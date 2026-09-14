@@ -10,6 +10,7 @@ class Program3
 {
     static void Main()
     {
+         Console.WriteLine("Shudarsan Paudel");
         Console.WriteLine($"Square of 4: {MathHelper.Square(4)}");
         Console.WriteLine($"Cube of 3: {MathHelper.Cube(3)}");
 

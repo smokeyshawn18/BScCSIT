@@ -2,7 +2,7 @@ using System;
 
 partial class Employee
 {
-    public string Name;
+    public string Name = "";
     public double Salary;
 
     public void ShowName()
@@ -20,6 +20,7 @@ class Program6
 {
     static void Main()
     {
+         Console.WriteLine("Shudarsan Paudel");
         Employee employee = new Employee();
 
         employee.Name = "Sita";
